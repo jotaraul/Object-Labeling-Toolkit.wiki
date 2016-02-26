@@ -1,0 +1,15 @@
+# Welcome to the Object-Labeling-Toolkit (OLT) wiki!
+
+This wiki aims to describe the different applications and functionalities of OLT, so the user can see at a glance if its interesting for his/her purposes.
+
+## Aplications
+
++ Calibration
++ Process rawlog
++ Localization
++ Sequential visualization
++ Label scene
++ Label rawlog
++ Dataset statistics
++ Create video
++ Segmentation
