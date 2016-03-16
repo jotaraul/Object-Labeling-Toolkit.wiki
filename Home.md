@@ -6,10 +6,11 @@ This wiki aims to describe the different applications and functionalities of OLT
 
 + [Calibration](https://github.com/jotaraul/Object-Labeling-Toolkit/wiki/OLT-Applications---Calibrate)
 + Process rawlog
-+ Localization
-+ Sequential visualization
++ Mapping
++ Visualize_reconstruction
 + Label scene
 + Label rawlog
 + Dataset statistics
++ Benchmark
 + Create video
 + Segmentation
